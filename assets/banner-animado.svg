@@ -1,377 +1,212 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
   <defs>
-    <!-- Fundos -->
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#020810"/>
-      <stop offset="50%" style="stop-color:#051525"/>
-      <stop offset="100%" style="stop-color:#020810"/>
-    </linearGradient>
-    <linearGradient id="floorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" style="stop-color:#0a2a3a;stop-opacity:0.6"/>
-      <stop offset="100%" style="stop-color:#020810;stop-opacity:1"/>
-    </linearGradient>
-    <linearGradient id="screenGlow" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" style="stop-color:#00cfff;stop-opacity:0.18"/>
-      <stop offset="100%" style="stop-color:#00cfff;stop-opacity:0.03"/>
-    </linearGradient>
-    <linearGradient id="screenGlow2" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" style="stop-color:#00ff88;stop-opacity:0.12"/>
-      <stop offset="100%" style="stop-color:#00ff88;stop-opacity:0.02"/>
-    </linearGradient>
-    <linearGradient id="personBody" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#020810"/>
-      <stop offset="30%" style="stop-color:#0d2535"/>
-      <stop offset="100%" style="stop-color:#020810"/>
-    </linearGradient>
-    <radialGradient id="lightLeft" cx="30%" cy="60%" r="50%">
-      <stop offset="0%" style="stop-color:#00cfff;stop-opacity:0.12"/>
-      <stop offset="100%" style="stop-color:#00cfff;stop-opacity:0"/>
-    </radialGradient>
-    <radialGradient id="lightRight" cx="80%" cy="50%" r="40%">
-      <stop offset="0%" style="stop-color:#0066ff;stop-opacity:0.1"/>
-      <stop offset="100%" style="stop-color:#0066ff;stop-opacity:0"/>
-    </radialGradient>
-    <radialGradient id="floorLight" cx="50%" cy="10%" r="80%">
-      <stop offset="0%" style="stop-color:#00cfff;stop-opacity:0.15"/>
-      <stop offset="100%" style="stop-color:#00cfff;stop-opacity:0"/>
-    </radialGradient>
-    <filter id="blur1"><feGaussianBlur stdDeviation="1"/></filter>
-    <filter id="blur2"><feGaussianBlur stdDeviation="2"/></filter>
-    <filter id="blur4"><feGaussianBlur stdDeviation="4"/></filter>
-    <filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
     <filter id="glowCyan">
       <feGaussianBlur stdDeviation="3" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <filter id="glowGreen">
-      <feGaussianBlur stdDeviation="2" result="b"/>
+    <filter id="glowRed">
+      <feGaussianBlur stdDeviation="4" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="panelClip1"><rect x="60" y="60" width="220" height="260"/></clipPath>
-    <clipPath id="panelClip2"><rect x="310" y="40" width="180" height="200"/></clipPath>
-    <clipPath id="panelClip3"><rect x="740" y="40" width="200" height="220"/></clipPath>
-    <clipPath id="panelClip4"><rect x="960" y="60" width="210" height="250"/></clipPath>
+    <filter id="blur2"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="blur5"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
 
-    <!-- Caminhos de partículas -->
-    <path id="fp1" d="M600,200 L420,130 L300,110 L200,120"/>
-    <path id="fp2" d="M600,200 L380,160 L260,170 L150,160"/>
-    <path id="fp3" d="M600,200 L780,130 L900,110 L1000,120"/>
-    <path id="fp4" d="M600,200 L820,160 L940,150 L1060,160"/>
-    <path id="fp5" d="M600,200 L560,120 L520,80 L480,50"/>
-    <path id="fp6" d="M600,200 L640,120 L680,80 L720,50"/>
+    <!-- Caminhos das partículas seguindo as linhas da imagem -->
+    <!-- Da mão esquerda da pessoa para o radar -->
+    <path id="fp1" d="M590,290 L520,270 L460,260 L420,255"/>
+    <!-- Do radar para o mapa mundi -->
+    <path id="fp2" d="M420,255 L380,200 L340,170 L300,155"/>
+    <!-- Da mão direita para a chave -->
+    <path id="fp3" d="M640,280 L700,270 L760,260 L820,250"/>
+    <!-- Do escudo para cima -->
+    <path id="fp4" d="M600,160 L600,120 L580,90 L560,70"/>
+    <!-- Conexões no mapa -->
+    <path id="fp5" d="M300,160 L350,150 L400,145 L450,150 L500,160"/>
+    <!-- Alerta vermelho pulsando -->
+    <path id="fp6" d="M150,180 L200,200 L250,220 L300,230"/>
+    <!-- Dados subindo nas barras -->
+    <path id="fp7" d="M200,480 L200,420 L200,360 L200,300"/>
+    <path id="fp8" d="M950,480 L950,400 L950,320 L950,260"/>
   </defs>
 
-  <!-- Fundo base -->
-  <rect width="1200" height="400" fill="url(#bg)"/>
+  <!-- IMAGEM DE FUNDO -->
+  <image href="./image.svg" x="0" y="0" width="1200" height="630" preserveAspectRatio="xMidYMid slice"/>
 
-  <!-- Iluminação ambiente -->
-  <rect width="1200" height="400" fill="url(#lightLeft)"/>
-  <rect width="1200" height="400" fill="url(#lightRight)"/>
+  <!-- Overlay sutil para profundidade -->
+  <rect width="1200" height="630" fill="#000820" opacity="0.15"/>
 
-  <!-- Piso reflexivo -->
-  <ellipse cx="600" cy="400" rx="600" ry="80" fill="url(#floorLight)" opacity="0.5"/>
-  <rect x="0" y="340" width="1200" height="60" fill="url(#floorGrad)"/>
+  <!-- ===== SCAN LINE PASSANDO ===== -->
+  <rect width="1200" height="3" fill="#00cfff" opacity="0.12">
+    <animate attributeName="y" values="-3;633" dur="4s" repeatCount="indefinite"/>
+  </rect>
 
-  <!-- Linhas do piso (perspectiva) -->
-  <g stroke="#00cfff" stroke-width="0.4" opacity="0.08">
-    <line x1="600" y1="340" x2="0" y2="400"/>
-    <line x1="600" y1="340" x2="200" y2="400"/>
-    <line x1="600" y1="340" x2="400" y2="400"/>
-    <line x1="600" y1="340" x2="600" y2="400"/>
-    <line x1="600" y1="340" x2="800" y2="400"/>
-    <line x1="600" y1="340" x2="1000" y2="400"/>
-    <line x1="600" y1="340" x2="1200" y2="400"/>
-    <line x1="0" y1="370" x2="1200" y2="370"/>
-    <line x1="0" y1="385" x2="1200" y2="385"/>
-    <line x1="0" y1="395" x2="1200" y2="395"/>
-  </g>
-
-  <!-- ===== TELA GRANDE ESQUERDA ===== -->
-  <g opacity="0.85">
-    <!-- Moldura -->
-    <rect x="58" y="58" width="224" height="264" rx="2" fill="none" stroke="#00cfff" stroke-width="1.2" opacity="0.5"/>
-    <rect x="60" y="60" width="220" height="260" fill="url(#screenGlow)"/>
-    <!-- Conteúdo da tela -->
-    <g clip-path="url(#panelClip1)" font-family="'Courier New', monospace" font-size="8" fill="#00cfff">
-      <!-- Linhas de código animadas -->
-      <text x="68" y="80" opacity="0.7">SYS.MONITOR v4.2.1</text>
-      <text x="68" y="92" opacity="0.6">──────────────────</text>
-      <text x="68" y="104" opacity="0.8">NET_STATUS: ACTIVE
-        <animate attributeName="opacity" values="0.8;0.3;0.8" dur="2s" repeatCount="indefinite"/>
-      </text>
-      <text x="68" y="116" opacity="0.7">NODES: 2,847 online</text>
-      <text x="68" y="128" fill="#00ff88" opacity="0.9">INTRUSION: NONE
-        <animate attributeName="opacity" values="0.9;0.4;0.9" dur="3s" repeatCount="indefinite"/>
-      </text>
-      <text x="68" y="140" opacity="0.6">FIREWALL: [████████]</text>
-      <text x="68" y="152" opacity="0.7">ENCRYPT: AES-256</text>
-      <text x="68" y="164" opacity="0.5">──────────────────</text>
-      <text x="68" y="176" fill="#00ff88" opacity="0.8">PING: 4ms</text>
-      <text x="68" y="188" opacity="0.6">BW: 10.4 GB/s</text>
-      <text x="68" y="200" opacity="0.7">PKT: 48,291/s</text>
-      <text x="68" y="212" opacity="0.5">──────────────────</text>
-      <!-- Bloco animado scroll -->
-      <g>
-        <animate attributeName="transform" attributeType="XML" type="translate" values="0,0;0,-60;0,-60;0,0" dur="8s" repeatCount="indefinite"/>
-        <text x="68" y="230" opacity="0.5">0xA3F2 → 192.168.1.1</text>
-        <text x="68" y="242" opacity="0.6">0xB1C4 → 10.0.0.254</text>
-        <text x="68" y="254" fill="#ff4444" opacity="0.8">ALERT: scan detected
-          <animate attributeName="opacity" values="0.8;0.1;0.8" dur="1s" repeatCount="indefinite"/>
-        </text>
-        <text x="68" y="266" opacity="0.5">BLOCK: 185.220.x.x</text>
-        <text x="68" y="278" fill="#00ff88" opacity="0.7">PATCH: applied</text>
-        <text x="68" y="290" opacity="0.4">LOG: 14:32:51 OK</text>
-        <text x="68" y="302" opacity="0.4">LOG: 14:32:52 OK</text>
-        <text x="68" y="314" opacity="0.4">LOG: 14:32:53 OK</text>
-      </g>
-    </g>
-    <!-- Scan line na tela -->
-    <rect x="60" y="60" width="220" height="8" fill="#00cfff" opacity="0.06" clip-path="url(#panelClip1)">
-      <animate attributeName="y" values="60;316;60" dur="3s" repeatCount="indefinite"/>
-    </rect>
-    <!-- Canto decorativo -->
-    <line x1="58" y1="68" x2="68" y2="68" stroke="#00cfff" stroke-width="1.5" opacity="0.9"/>
-    <line x1="68" y1="58" x2="68" y2="68" stroke="#00cfff" stroke-width="1.5" opacity="0.9"/>
-    <line x1="274" y1="58" x2="274" y2="68" stroke="#00cfff" stroke-width="1.5" opacity="0.9"/>
-    <line x1="264" y1="68" x2="274" y2="68" stroke="#00cfff" stroke-width="1.5" opacity="0.9"/>
-  </g>
-
-  <!-- ===== TELA MENOR ESQUERDA CENTRO ===== -->
-  <g opacity="0.8">
-    <rect x="308" y="38" width="184" height="204" rx="2" fill="none" stroke="#00ff88" stroke-width="1" opacity="0.4"/>
-    <rect x="310" y="40" width="180" height="200" fill="url(#screenGlow2)"/>
-    <g clip-path="url(#panelClip2)" font-family="'Courier New', monospace" font-size="8" fill="#00ff88">
-      <text x="318" y="58" opacity="0.9">TRAFFIC ANALYSIS</text>
-      <text x="318" y="70" opacity="0.5">────────────────</text>
-      <!-- Barras de tráfego animadas -->
-      <rect x="318" y="80" width="40" height="6" fill="#00ff88" opacity="0.6">
-        <animate attributeName="width" values="40;80;55;90;40" dur="4s" repeatCount="indefinite"/>
-      </rect>
-      <rect x="318" y="92" width="70" height="6" fill="#00cfff" opacity="0.6">
-        <animate attributeName="width" values="70;40;100;60;70" dur="3.5s" repeatCount="indefinite"/>
-      </rect>
-      <rect x="318" y="104" width="55" height="6" fill="#00ff88" opacity="0.6">
-        <animate attributeName="width" values="55;90;30;75;55" dur="5s" repeatCount="indefinite"/>
-      </rect>
-      <rect x="318" y="116" width="85" height="6" fill="#00cfff" opacity="0.5">
-        <animate attributeName="width" values="85;50;120;65;85" dur="4.5s" repeatCount="indefinite"/>
-      </rect>
-      <rect x="318" y="128" width="30" height="6" fill="#ff4444" opacity="0.7">
-        <animate attributeName="width" values="30;60;20;45;30" dur="2s" repeatCount="indefinite"/>
-      </rect>
-      <text x="318" y="150" opacity="0.5">────────────────</text>
-      <text x="318" y="162" opacity="0.8">GEO: BR/PA/Belém</text>
-      <text x="318" y="174" opacity="0.6">LAT: -1.455 S</text>
-      <text x="318" y="186" opacity="0.6">LON: -48.502 W</text>
-      <text x="318" y="198" opacity="0.4" fill="#00cfff">TZ: America/Belem</text>
-      <text x="318" y="228" opacity="0.5">──────────────────</text>
-    </g>
-    <rect x="310" y="40" width="180" height="6" fill="#00ff88" opacity="0.05">
-      <animate attributeName="y" values="40;236;40" dur="2.5s" repeatCount="indefinite"/>
-    </rect>
-  </g>
-
-  <!-- ===== TELA DIREITA CENTRO ===== -->
-  <g opacity="0.8">
-    <rect x="738" y="38" width="204" height="224" rx="2" fill="none" stroke="#00cfff" stroke-width="1" opacity="0.4"/>
-    <rect x="740" y="40" width="200" height="220" fill="url(#screenGlow)"/>
-    <g clip-path="url(#panelClip3)" font-family="'Courier New', monospace" font-size="8" fill="#00cfff">
-      <text x="748" y="58" opacity="0.9">INFRA DASHBOARD</text>
-      <text x="748" y="70" opacity="0.5">──────────────────</text>
-      <text x="748" y="82" fill="#00ff88" opacity="0.8">● WBServicos: UP
-        <animate attributeName="opacity" values="0.8;0.3;0.8" dur="2.5s" repeatCount="indefinite"/>
-      </text>
-      <text x="748" y="94" fill="#00ff88" opacity="0.8">● WBLink: UP
-        <animate attributeName="opacity" values="0.8;0.3;0.8" dur="3s" repeatCount="indefinite" begin="0.5s"/>
-      </text>
-      <text x="748" y="106" fill="#00ff88" opacity="0.8">● Eduklab: UP
-        <animate attributeName="opacity" values="0.8;0.3;0.8" dur="2s" repeatCount="indefinite" begin="1s"/>
-      </text>
-      <text x="748" y="118" opacity="0.5">──────────────────</text>
-      <text x="748" y="130" opacity="0.7">CPU: 
-        <animate attributeName="opacity" values="0.7;1;0.7" dur="1s" repeatCount="indefinite"/>
-      </text>
-      <rect x="775" y="122" width="0" height="8" fill="#00cfff" opacity="0.7">
-        <animate attributeName="width" values="30;80;45;60;30" dur="3s" repeatCount="indefinite"/>
-      </rect>
-      <text x="748" y="148" opacity="0.7">MEM:</text>
-      <rect x="775" y="140" width="0" height="8" fill="#00ff88" opacity="0.7">
-        <animate attributeName="width" values="60;40;75;50;60" dur="4s" repeatCount="indefinite"/>
-      </rect>
-      <text x="748" y="166" opacity="0.7">NET:</text>
-      <rect x="775" y="158" width="0" height="8" fill="#00cfff" opacity="0.7">
-        <animate attributeName="width" values="80;110;60;95;80" dur="2.5s" repeatCount="indefinite"/>
-      </rect>
-      <text x="748" y="184" opacity="0.5">──────────────────</text>
-      <text x="748" y="196" opacity="0.6">UPTIME: 99.98%</text>
-      <text x="748" y="208" opacity="0.6">SLA: 99.9%</text>
-      <text x="748" y="220" fill="#00ff88" opacity="0.7">STATUS: OPTIMAL</text>
-      <text x="748" y="248" opacity="0.4">──────────────────</text>
-    </g>
-    <rect x="740" y="40" width="200" height="6" fill="#00cfff" opacity="0.05">
-      <animate attributeName="y" values="40;256;40" dur="3.5s" repeatCount="indefinite"/>
-    </rect>
-  </g>
-
-  <!-- ===== TELA GRANDE DIREITA ===== -->
-  <g opacity="0.85">
-    <rect x="958" y="58" width="214" height="254" rx="2" fill="none" stroke="#00cfff" stroke-width="1.2" opacity="0.5"/>
-    <rect x="960" y="60" width="210" height="250" fill="url(#screenGlow)"/>
-    <g clip-path="url(#panelClip4)" font-family="'Courier New', monospace" font-size="8" fill="#00cfff">
-      <text x="968" y="78" opacity="0.9">SECURITY CONSOLE</text>
-      <text x="968" y="90" opacity="0.5">──────────────────</text>
-      <text x="968" y="102" opacity="0.7">SCAN: running...
-        <animate attributeName="opacity" values="0.7;0.2;0.7" dur="1.5s" repeatCount="indefinite"/>
-      </text>
-      <text x="968" y="114" fill="#00ff88" opacity="0.8">VULN: 0 critical</text>
-      <text x="968" y="126" opacity="0.6">PATCH: up to date</text>
-      <text x="968" y="138" opacity="0.5">──────────────────</text>
-      <text x="968" y="150" opacity="0.6">HASH VERIFY:</text>
-      <text x="968" y="162" opacity="0.4" font-size="7">SHA256: a3f2b1...</text>
-      <text x="968" y="174" fill="#00ff88" opacity="0.7">✓ VALID</text>
-      <text x="968" y="186" opacity="0.5">──────────────────</text>
-      <text x="968" y="198" opacity="0.7">CONNECTIONS:</text>
-      <g>
-        <animate attributeName="transform" attributeType="XML" type="translate" values="0,0;0,-48;0,-48;0,0" dur="6s" repeatCount="indefinite"/>
-        <text x="968" y="212" opacity="0.5" font-size="7">192.168.1.x [safe]</text>
-        <text x="968" y="222" opacity="0.5" font-size="7">10.0.0.x [safe]</text>
-        <text x="968" y="232" fill="#ff4444" opacity="0.8" font-size="7">185.220.x [BLOCK]
-          <animate attributeName="opacity" values="0.8;0.1;0.8" dur="0.8s" repeatCount="indefinite"/>
-        </text>
-        <text x="968" y="242" opacity="0.5" font-size="7">172.16.x [safe]</text>
-        <text x="968" y="252" opacity="0.5" font-size="7">10.10.x [safe]</text>
-        <text x="968" y="262" opacity="0.4" font-size="7">203.0.x [safe]</text>
-        <text x="968" y="272" opacity="0.4" font-size="7">198.51.x [safe]</text>
-        <text x="968" y="282" opacity="0.4" font-size="7">100.64.x [safe]</text>
-        <text x="968" y="292" opacity="0.4" font-size="7">169.254.x [safe]</text>
-      </g>
-    </g>
-    <rect x="960" y="60" width="210" height="6" fill="#00cfff" opacity="0.05">
-      <animate attributeName="y" values="60;306;60" dur="4s" repeatCount="indefinite"/>
-    </rect>
-    <line x1="958" y1="68" x2="968" y2="68" stroke="#00cfff" stroke-width="1.5" opacity="0.9"/>
-    <line x1="968" y1="58" x2="968" y2="68" stroke="#00cfff" stroke-width="1.5" opacity="0.9"/>
-    <line x1="1164" y1="58" x2="1164" y2="68" stroke="#00cfff" stroke-width="1.5" opacity="0.9"/>
-    <line x1="1154" y1="68" x2="1164" y2="68" stroke="#00cfff" stroke-width="1.5" opacity="0.9"/>
-  </g>
-
-  <!-- ===== LINHAS DE CONEXÃO DAS TELAS AO CENTRO ===== -->
-  <g stroke="#00cfff" stroke-width="0.6" fill="none" opacity="0.2">
-    <line x1="282" y1="190" x2="580" y2="210"/>
-    <line x1="490" y1="140" x2="580" y2="195"/>
-    <line x1="718" y1="140" x2="620" y2="195"/>
-    <line x1="958" y1="190" x2="620" y2="210"/>
-  </g>
-
-  <!-- ===== PARTÍCULAS DE DADOS ===== -->
-  <circle r="3" fill="#00cfff" filter="url(#glowCyan)">
-    <animateMotion dur="3s" repeatCount="indefinite" begin="0s"><mpath href="#fp1"/></animateMotion>
-    <animate attributeName="opacity" values="0;1;1;0" dur="3s" repeatCount="indefinite"/>
+  <!-- ===== PONTOS PULSANTES NO MAPA MUNDI ===== -->
+  <!-- Ponto Brasil -->
+  <circle cx="310" cy="310" r="4" fill="#ff4444" filter="url(#glowRed)">
+    <animate attributeName="r" values="3;7;3" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;0.3;0.9" dur="2s" repeatCount="indefinite"/>
   </circle>
-  <circle r="2" fill="#00ff88" filter="url(#glowGreen)">
-    <animateMotion dur="3s" repeatCount="indefinite" begin="1.5s"><mpath href="#fp1"/></animateMotion>
-    <animate attributeName="opacity" values="0;0.8;0.8;0" dur="3s" repeatCount="indefinite" begin="1.5s"/>
+  <circle cx="310" cy="310" r="12" fill="none" stroke="#ff4444" stroke-width="1" opacity="0.4">
+    <animate attributeName="r" values="8;20;8" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.4;0;0.4" dur="2s" repeatCount="indefinite"/>
   </circle>
-  <circle r="3" fill="#00cfff" filter="url(#glowCyan)">
-    <animateMotion dur="3.5s" repeatCount="indefinite" begin="0.3s"><mpath href="#fp2"/></animateMotion>
-    <animate attributeName="opacity" values="0;1;1;0" dur="3.5s" repeatCount="indefinite" begin="0.3s"/>
+
+  <!-- Ponto Europa -->
+  <circle cx="380" cy="260" r="3" fill="#00cfff" filter="url(#glowCyan)">
+    <animate attributeName="r" values="2;5;2" dur="2.5s" repeatCount="indefinite" begin="0.5s"/>
+    <animate attributeName="opacity" values="0.8;0.3;0.8" dur="2.5s" repeatCount="indefinite" begin="0.5s"/>
   </circle>
+  <circle cx="380" cy="260" r="8" fill="none" stroke="#00cfff" stroke-width="0.8" opacity="0.3">
+    <animate attributeName="r" values="6;15;6" dur="2.5s" repeatCount="indefinite" begin="0.5s"/>
+    <animate attributeName="opacity" values="0.3;0;0.3" dur="2.5s" repeatCount="indefinite" begin="0.5s"/>
+  </circle>
+
+  <!-- Ponto Ásia -->
+  <circle cx="460" cy="255" r="3" fill="#ff4444" filter="url(#glowRed)">
+    <animate attributeName="r" values="2;6;2" dur="1.8s" repeatCount="indefinite" begin="1s"/>
+    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="1.8s" repeatCount="indefinite" begin="1s"/>
+  </circle>
+
+  <!-- Ponto EUA -->
+  <circle cx="260" cy="265" r="3" fill="#00cfff" filter="url(#glowCyan)">
+    <animate attributeName="r" values="2;5;2" dur="3s" repeatCount="indefinite" begin="1.5s"/>
+    <animate attributeName="opacity" values="0.8;0.3;0.8" dur="3s" repeatCount="indefinite" begin="1.5s"/>
+  </circle>
+
+  <!-- ===== RADAR PULSANTE ===== -->
+  <!-- Linha de varredura do radar -->
+  <circle cx="430" cy="340" r="55" fill="none" stroke="#00cfff" stroke-width="0.5" opacity="0.2"/>
+  <circle cx="430" cy="340" r="35" fill="none" stroke="#00cfff" stroke-width="0.5" opacity="0.2"/>
+  <circle cx="430" cy="340" r="18" fill="none" stroke="#00cfff" stroke-width="0.5" opacity="0.2"/>
+  <line x1="430" y1="340" x2="485" y2="340" stroke="#00ff88" stroke-width="1.5" opacity="0.6">
+    <animateTransform attributeName="transform" type="rotate" from="0 430 340" to="360 430 340" dur="3s" repeatCount="indefinite"/>
+  </line>
+  <!-- Ponto detectado no radar -->
+  <circle cx="455" cy="315" r="4" fill="#ff4444" filter="url(#glowRed)">
+    <animate attributeName="opacity" values="1;0;1" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="410" cy="360" r="3" fill="#ff4444" filter="url(#glowRed)">
+    <animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite" begin="0.7s"/>
+  </circle>
+
+  <!-- ===== PONTO DE TOQUE DA MÃO NA TELA ===== -->
+  <circle cx="590" cy="300" r="15" fill="none" stroke="#00cfff" stroke-width="1.5" opacity="0.7">
+    <animate attributeName="r" values="12;22;12" dur="1.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;0.1;0.7" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="590" cy="300" r="6" fill="#00cfff" opacity="0.5" filter="url(#glowCyan)">
+    <animate attributeName="r" values="5;9;5" dur="1.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;0.9;0.5" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- ===== ALERTA VERMELHO PISCANDO (painel superior esq) ===== -->
+  <rect x="95" y="135" width="180" height="130" rx="4" fill="#ff0000" opacity="0">
+    <animate attributeName="opacity" values="0;0.04;0;0.04;0" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <text x="175" y="175" font-family="'Courier New', monospace" font-size="9" fill="#ff4444"
+        text-anchor="middle" filter="url(#glowRed)">
+    ⚠ INTRUSION DETECTED
+    <animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/>
+  </text>
+  <text x="175" y="190" font-family="'Courier New', monospace" font-size="8" fill="#ff6666"
+        text-anchor="middle">
+    185.220.101.x BLOCKED
+    <animate attributeName="opacity" values="0.8;0.1;0.8" dur="1.2s" repeatCount="indefinite" begin="0.3s"/>
+  </text>
+
+  <!-- ===== BARRAS DO GRÁFICO ANIMADAS (painel inferior esq) ===== -->
+  <g opacity="0.5">
+    <rect x="135" y="490" width="10" height="0" fill="#00cfff" rx="1">
+      <animate attributeName="height" values="20;50;30;60;20" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="490;460;470;450;490" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="150" y="490" width="10" height="0" fill="#00cfff" rx="1">
+      <animate attributeName="height" values="40;20;60;35;40" dur="3.5s" repeatCount="indefinite" begin="0.3s"/>
+      <animate attributeName="y" values="470;480;450;465;470" dur="3.5s" repeatCount="indefinite" begin="0.3s"/>
+    </rect>
+    <rect x="165" y="490" width="10" height="0" fill="#00cfff" rx="1">
+      <animate attributeName="height" values="55;30;45;70;55" dur="2.8s" repeatCount="indefinite" begin="0.6s"/>
+      <animate attributeName="y" values="455;470;465;440;455" dur="2.8s" repeatCount="indefinite" begin="0.6s"/>
+    </rect>
+    <rect x="180" y="490" width="10" height="0" fill="#1a8fff" rx="1">
+      <animate attributeName="height" values="30;65;40;25;30" dur="4s" repeatCount="indefinite" begin="0.9s"/>
+      <animate attributeName="y" values="470;445;460;475;470" dur="4s" repeatCount="indefinite" begin="0.9s"/>
+    </rect>
+    <rect x="195" y="490" width="10" height="0" fill="#00cfff" rx="1">
+      <animate attributeName="height" values="45;25;70;40;45" dur="3.2s" repeatCount="indefinite" begin="1.2s"/>
+      <animate attributeName="y" values="465;475;440;460;465" dur="3.2s" repeatCount="indefinite" begin="1.2s"/>
+    </rect>
+  </g>
+
+  <!-- ===== BARRAS DIREITA ===== -->
+  <g opacity="0.5">
+    <rect x="910" y="490" width="10" height="0" fill="#00cfff" rx="1">
+      <animate attributeName="height" values="35;55;25;65;35" dur="3s" repeatCount="indefinite" begin="0.4s"/>
+      <animate attributeName="y" values="465;445;475;435;465" dur="3s" repeatCount="indefinite" begin="0.4s"/>
+    </rect>
+    <rect x="925" y="490" width="10" height="0" fill="#1a8fff" rx="1">
+      <animate attributeName="height" values="50;30;65;40;50" dur="3.5s" repeatCount="indefinite" begin="0.7s"/>
+      <animate attributeName="y" values="450;470;435;460;450" dur="3.5s" repeatCount="indefinite" begin="0.7s"/>
+    </rect>
+    <rect x="940" y="490" width="10" height="0" fill="#00cfff" rx="1">
+      <animate attributeName="height" values="25;60;45;30;25" dur="2.8s" repeatCount="indefinite" begin="1s"/>
+      <animate attributeName="y" values="475;440;455;470;475" dur="2.8s" repeatCount="indefinite" begin="1s"/>
+    </rect>
+    <rect x="955" y="490" width="10" height="0" fill="#00cfff" rx="1">
+      <animate attributeName="height" values="60;35;50;70;60" dur="4s" repeatCount="indefinite" begin="1.3s"/>
+      <animate attributeName="y" values="440;465;450;430;440" dur="4s" repeatCount="indefinite" begin="1.3s"/>
+    </rect>
+    <rect x="970" y="490" width="10" height="0" fill="#1a8fff" rx="1">
+      <animate attributeName="height" values="40;70;30;55;40" dur="3.2s" repeatCount="indefinite" begin="0.2s"/>
+      <animate attributeName="y" values="460;430;470;445;460" dur="3.2s" repeatCount="indefinite" begin="0.2s"/>
+    </rect>
+  </g>
+
+  <!-- ===== PARTÍCULAS DE DADOS FLUINDO ===== -->
   <circle r="3" fill="#00cfff" filter="url(#glowCyan)">
-    <animateMotion dur="3s" repeatCount="indefinite" begin="0.5s"><mpath href="#fp3"/></animateMotion>
+    <animateMotion dur="2.5s" repeatCount="indefinite" begin="0s"><mpath href="#fp1"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="2" fill="#00ff88">
+    <animateMotion dur="2.5s" repeatCount="indefinite" begin="1.2s"><mpath href="#fp1"/></animateMotion>
+    <animate attributeName="opacity" values="0;0.8;0.8;0" dur="2.5s" repeatCount="indefinite" begin="1.2s"/>
+  </circle>
+  <circle r="3" fill="#ff4444" filter="url(#glowRed)">
+    <animateMotion dur="3s" repeatCount="indefinite" begin="0.5s"><mpath href="#fp2"/></animateMotion>
     <animate attributeName="opacity" values="0;1;1;0" dur="3s" repeatCount="indefinite" begin="0.5s"/>
   </circle>
-  <circle r="2" fill="#00ff88" filter="url(#glowGreen)">
-    <animateMotion dur="3s" repeatCount="indefinite" begin="2s"><mpath href="#fp3"/></animateMotion>
-    <animate attributeName="opacity" values="0;0.8;0.8;0" dur="3s" repeatCount="indefinite" begin="2s"/>
-  </circle>
-  <circle r="3" fill="#00cfff" filter="url(#glowCyan)">
-    <animateMotion dur="3.5s" repeatCount="indefinite" begin="1s"><mpath href="#fp4"/></animateMotion>
-    <animate attributeName="opacity" values="0;1;1;0" dur="3.5s" repeatCount="indefinite" begin="1s"/>
-  </circle>
-  <circle r="2.5" fill="#00ff88" filter="url(#glowGreen)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" begin="0.8s"><mpath href="#fp5"/></animateMotion>
-    <animate attributeName="opacity" values="0;0.9;0.9;0" dur="2.5s" repeatCount="indefinite" begin="0.8s"/>
-  </circle>
   <circle r="2.5" fill="#00cfff" filter="url(#glowCyan)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" begin="1.8s"><mpath href="#fp6"/></animateMotion>
-    <animate attributeName="opacity" values="0;0.9;0.9;0" dur="2.5s" repeatCount="indefinite" begin="1.8s"/>
+    <animateMotion dur="2.8s" repeatCount="indefinite" begin="0.3s"><mpath href="#fp3"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.8s" repeatCount="indefinite" begin="0.3s"/>
+  </circle>
+  <circle r="2" fill="#00cfff" filter="url(#glowCyan)">
+    <animateMotion dur="2s" repeatCount="indefinite" begin="1s"><mpath href="#fp4"/></animateMotion>
+    <animate attributeName="opacity" values="0;0.9;0.9;0" dur="2s" repeatCount="indefinite" begin="1s"/>
+  </circle>
+  <circle r="2" fill="#ff4444">
+    <animateMotion dur="3.5s" repeatCount="indefinite" begin="0.8s"><mpath href="#fp5"/></animateMotion>
+    <animate attributeName="opacity" values="0;0.8;0.8;0" dur="3.5s" repeatCount="indefinite" begin="0.8s"/>
   </circle>
 
-  <!-- ===== SILHUETA DA PESSOA ===== -->
-  <!-- Sombra no chão -->
-  <ellipse cx="600" cy="348" rx="45" ry="8" fill="#00cfff" opacity="0.06" filter="url(#blur4)"/>
-
-  <!-- Pernas -->
-  <rect x="582" y="290" width="14" height="55" rx="5" fill="#0a1f2e"/>
-  <rect x="602" y="290" width="14" height="55" rx="5" fill="#0a1f2e"/>
-
-  <!-- Sapatos -->
-  <ellipse cx="589" cy="346" rx="10" ry="5" fill="#061520"/>
-  <ellipse cx="609" cy="346" rx="10" ry="5" fill="#061520"/>
-
-  <!-- Corpo/torso -->
-  <rect x="574" y="195" width="52" height="100" rx="8" fill="#0a1f2e"/>
-  <!-- Destaque lateral esquerdo (iluminação das telas) -->
-  <rect x="574" y="195" width="8" height="100" rx="4" fill="#00cfff" opacity="0.08"/>
-
-  <!-- Cintura -->
-  <rect x="576" y="285" width="48" height="12" rx="4" fill="#081828"/>
-
-  <!-- Braço esquerdo levantado (apontando para tela) -->
-  <line x1="574" y1="220" x2="490" y2="160" stroke="#0a1f2e" stroke-width="16" stroke-linecap="round"/>
-  <line x1="574" y1="220" x2="490" y2="160" stroke="#00cfff" stroke-width="1" stroke-linecap="round" opacity="0.1"/>
-  <!-- Mão esquerda -->
-  <circle cx="487" cy="158" r="7" fill="#0d2535"/>
-  <!-- Ponto de toque holográfico -->
-  <circle cx="487" cy="158" r="12" fill="none" stroke="#00cfff" stroke-width="0.8" opacity="0.5">
-    <animate attributeName="r" values="10;16;10" dur="2s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.5;0.1;0.5" dur="2s" repeatCount="indefinite"/>
+  <!-- ===== ESCUDO PULSANTE ===== -->
+  <circle cx="600" cy="155" r="40" fill="none" stroke="#00cfff" stroke-width="1" opacity="0.3">
+    <animate attributeName="r" values="38;48;38" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.3;0.05;0.3" dur="3s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="487" cy="158" r="4" fill="#00cfff" opacity="0.6">
-    <animate attributeName="opacity" values="0.6;1;0.6" dur="1s" repeatCount="indefinite"/>
+  <circle cx="600" cy="155" r="25" fill="none" stroke="#00cfff" stroke-width="0.8" opacity="0.2">
+    <animate attributeName="r" values="23;30;23" dur="2s" repeatCount="indefinite" begin="0.5s"/>
+    <animate attributeName="opacity" values="0.2;0.05;0.2" dur="2s" repeatCount="indefinite" begin="0.5s"/>
   </circle>
 
-  <!-- Braço direito levantado (apontando para outra tela) -->
-  <line x1="626" y1="220" x2="720" y2="155" stroke="#0a1f2e" stroke-width="14" stroke-linecap="round"/>
-  <line x1="626" y1="220" x2="720" y2="155" stroke="#00cfff" stroke-width="1" stroke-linecap="round" opacity="0.08"/>
-  <!-- Mão direita -->
-  <circle cx="723" cy="153" r="6" fill="#0d2535"/>
-  <!-- Ponto de toque holográfico direita -->
-  <circle cx="723" cy="153" r="10" fill="none" stroke="#00cfff" stroke-width="0.8" opacity="0.4">
-    <animate attributeName="r" values="8;14;8" dur="2.5s" repeatCount="indefinite" begin="0.8s"/>
-    <animate attributeName="opacity" values="0.4;0.1;0.4" dur="2.5s" repeatCount="indefinite" begin="0.8s"/>
-  </circle>
-  <circle cx="723" cy="153" r="3" fill="#00cfff" opacity="0.5">
-    <animate attributeName="opacity" values="0.5;0.9;0.5" dur="1.2s" repeatCount="indefinite" begin="0.8s"/>
-  </circle>
-
-  <!-- Cabeça -->
-  <ellipse cx="600" cy="178" rx="20" ry="23" fill="#0a1f2e"/>
-  <!-- Reflexo telas no rosto -->
-  <ellipse cx="596" cy="175" rx="8" ry="10" fill="#00cfff" opacity="0.05"/>
-
-  <!-- ===== TEXTO CENTRAL ===== -->
-  <!-- Halo -->
-  <text x="600" y="390" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700"
-        text-anchor="middle" fill="#00cfff" opacity="0.2" filter="url(#blur4)">
-    Waldemir Botelho
-  </text>
-  <!-- Nome -->
-  <text x="600" y="388" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700"
-        text-anchor="middle" fill="#ffffff" opacity="0.9">
-    Waldemir Botelho
-  </text>
-  <!-- Subtítulo -->
-  <text x="600" y="402" font-family="'Courier New', monospace" font-size="10"
-        text-anchor="middle" fill="#00cfff" letter-spacing="2" opacity="0.0">
-    Consultoria em Infraestrutura e Tecnologia
-  </text>
-
-  <!-- Timestamp no topo -->
-  <text x="600" y="22" font-family="'Courier New', monospace" font-size="10"
-        text-anchor="middle" fill="#00cfff" opacity="0.4" letter-spacing="3">
-    SISTEMA ATIVO — MONITORAMENTO EM TEMPO REAL
-  </text>
-  <line x1="300" y1="28" x2="900" y2="28" stroke="#00cfff" stroke-width="0.4" opacity="0.2"/>
+  <!-- ===== CÍRCULO DO PISO PULSANTE ===== -->
+  <ellipse cx="590" cy="590" rx="120" ry="20" fill="none" stroke="#00cfff" stroke-width="1" opacity="0.4">
+    <animate attributeName="rx" values="110;140;110" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.4;0.1;0.4" dur="3s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="590" cy="590" rx="80" ry="14" fill="none" stroke="#00cfff" stroke-width="0.8" opacity="0.3">
+    <animate attributeName="rx" values="75;100;75" dur="2.5s" repeatCount="indefinite" begin="0.5s"/>
+    <animate attributeName="opacity" values="0.3;0.08;0.3" dur="2.5s" repeatCount="indefinite" begin="0.5s"/>
+  </ellipse>
 
 </svg>
