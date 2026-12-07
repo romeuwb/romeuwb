@@ -91,8 +91,21 @@ Com mais de duas décadas de experiência em tecnologia, lidero a **W. B. Soluç
 ### 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats-two-omega-43.vercel.app/api?username=romeuwb&show_icons=true&rank_icon=default&theme=tokyonight&locale=pt-br&hide=contribs&custom_title=Estat%C3%ADsticas%20do%20GitHub" alt="Estatísticas e rank do GitHub" />
-  <img height="175" src="https://github-profile-summary-cards-rust-gamma.vercel.app/api/cards/most-commit-language?username=romeuwb&theme=tokyonight" alt="Linguagens mais usadas nos commits" />
+  <img src="https://github-readme-stats-two-omega-43.vercel.app/api?username=romeuwb&show_icons=true&rank_icon=default&theme=tokyonight&locale=pt-br&hide=contribs&custom_title=Estat%C3%ADsticas%20do%20GitHub" alt="Estatísticas e rank do GitHub" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards-rust-gamma.vercel.app/api/cards/profile-details?username=romeuwb&theme=tokyonight&animation=load&name=Waldemir+Botelho" alt="Detalhes do perfil" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards-rust-gamma.vercel.app/api/cards/repos-per-language?username=romeuwb&theme=tokyonight&animation=load&exclude=html%2Ccss&exclude_repos=workspace%2Cromeuwb" alt="Linguagens por repositório" />
+  <img src="https://github-profile-summary-cards-rust-gamma.vercel.app/api/cards/most-commit-language?username=romeuwb&theme=tokyonight&animation=load&exclude=html%2Ccss&exclude_repos=workspace%2Cromeuwb" alt="Linguagens mais usadas nos commits" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards-rust-gamma.vercel.app/api/cards/stats?username=romeuwb&theme=tokyonight&animation=load" alt="Estatísticas gerais" />
+  <img src="https://github-profile-summary-cards-rust-gamma.vercel.app/api/cards/productive-time?username=romeuwb&theme=tokyonight&animation=load&timeZone=America%2FBelem&exclude_repos=workspace%2Cromeuwb" alt="Horários mais produtivos" />
 </div>
 
 ### 🐍 Atividade de contribuições
