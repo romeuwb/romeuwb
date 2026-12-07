@@ -92,7 +92,7 @@ Com mais de duas décadas de experiência em tecnologia, lidero a **W. B. Soluç
 
 <div align="center">
   <img height="175" src="https://github-readme-stats-two-omega-43.vercel.app/api?username=romeuwb&show_icons=true&rank_icon=default&theme=tokyonight&locale=pt-br&hide=contribs&custom_title=Estat%C3%ADsticas%20do%20GitHub" alt="Estatísticas e rank do GitHub" />
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=romeuwb&theme=tokyonight" alt="Linguagens mais usadas nos commits" />
+  <img height="175" src="https://github-profile-summary-cards-rust-gamma.vercel.app/api/cards/most-commit-language?username=romeuwb&theme=tokyonight" alt="Linguagens mais usadas nos commits" />
 </div>
 
 ### 🐍 Atividade de contribuições
