@@ -91,7 +91,7 @@ Com mais de duas décadas de experiência em tecnologia, lidero a **W. B. Soluç
 ### 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats-two-omega-43.vercel.app/api?username=romeuwb&show_icons=true&rank_icon=default&theme=tokyonight&locale=pt-br&hide=contribs&custom_title=Estat%C3%ADsticas%20do%20GitHub" alt="Estatísticas e rank do GitHub" />
+  <img src="https://github-stats-extended-backend-murex.vercel.app/api?username=romeuwb&show_icons=true&rank_icon=default&theme=tokyonight&locale=pt-br&hide=contribs&custom_title=Estat%C3%ADsticas%20do%20GitHub" alt="Estatísticas e rank do GitHub" />
 </div>
 
 <div align="center">
