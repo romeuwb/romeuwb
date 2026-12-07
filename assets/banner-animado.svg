@@ -14,34 +14,47 @@
     <animate attributeName="y" values="-2;834" dur="5s" repeatCount="indefinite"/>
   </rect>
 
-  <!-- Pontos no mapa mundi (centro: 431, 167) -->
-  <circle cx="380" cy="175" r="5" fill="#ff4444" filter="url(#gr)">
+  <!-- Pontos no mapa mundi sobrepostos aos pontos da imagem -->
+  <!-- Ponto América do Norte -->
+  <circle cx="368" cy="168" r="5" fill="#ff4444" filter="url(#gr)">
     <animate attributeName="r" values="4;9;4" dur="2s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.9;0.3;0.9" dur="2s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="380" cy="175" r="12" fill="none" stroke="#ff4444" stroke-width="1.2">
+  <circle cx="368" cy="168" r="12" fill="none" stroke="#ff4444" stroke-width="1.2">
     <animate attributeName="r" values="10;22;10" dur="2s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.4;0;0.4" dur="2s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="430" cy="155" r="4" fill="#ff4444" filter="url(#gr)">
-    <animate attributeName="r" values="3;7;3" dur="1.8s" repeatCount="indefinite" begin="0.6s"/>
-    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="1.8s" repeatCount="indefinite" begin="0.6s"/>
+  <!-- Ponto Europa -->
+  <circle cx="415" cy="155" r="5" fill="#ff4444" filter="url(#gr)">
+    <animate attributeName="r" values="4;8;4" dur="1.8s" repeatCount="indefinite" begin="0.4s"/>
+    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="1.8s" repeatCount="indefinite" begin="0.4s"/>
   </circle>
-  <circle cx="470" cy="158" r="4" fill="#00cfff" filter="url(#gc)">
-    <animate attributeName="r" values="3;6;3" dur="2.5s" repeatCount="indefinite" begin="0.3s"/>
-    <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.5s" repeatCount="indefinite" begin="0.3s"/>
+  <circle cx="415" cy="155" r="11" fill="none" stroke="#ff4444" stroke-width="1">
+    <animate attributeName="r" values="9;20;9" dur="1.8s" repeatCount="indefinite" begin="0.4s"/>
+    <animate attributeName="opacity" values="0.4;0;0.4" dur="1.8s" repeatCount="indefinite" begin="0.4s"/>
   </circle>
-  <circle cx="470" cy="158" r="10" fill="none" stroke="#00cfff" stroke-width="1">
-    <animate attributeName="r" values="8;18;8" dur="2.5s" repeatCount="indefinite" begin="0.3s"/>
-    <animate attributeName="opacity" values="0.3;0;0.3" dur="2.5s" repeatCount="indefinite" begin="0.3s"/>
+  <!-- Ponto Ásia -->
+  <circle cx="462" cy="152" r="5" fill="#ff4444" filter="url(#gr)">
+    <animate attributeName="r" values="4;8;4" dur="2.2s" repeatCount="indefinite" begin="0.8s"/>
+    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.2s" repeatCount="indefinite" begin="0.8s"/>
   </circle>
-  <circle cx="340" cy="162" r="4" fill="#ff4444" filter="url(#gr)">
-    <animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite" begin="1.2s"/>
-    <animate attributeName="opacity" values="0.8;0.2;0.8" dur="3s" repeatCount="indefinite" begin="1.2s"/>
+  <circle cx="462" cy="152" r="11" fill="none" stroke="#ff4444" stroke-width="1">
+    <animate attributeName="r" values="9;20;9" dur="2.2s" repeatCount="indefinite" begin="0.8s"/>
+    <animate attributeName="opacity" values="0.4;0;0.4" dur="2.2s" repeatCount="indefinite" begin="0.8s"/>
   </circle>
-  <circle cx="455" cy="178" r="3" fill="#00cfff" filter="url(#gc)">
-    <animate attributeName="r" values="2;5;2" dur="2.2s" repeatCount="indefinite" begin="0.8s"/>
-    <animate attributeName="opacity" values="0.7;0.2;0.7" dur="2.2s" repeatCount="indefinite" begin="0.8s"/>
+  <!-- Ponto América do Sul -->
+  <circle cx="388" cy="182" r="4" fill="#ff4444" filter="url(#gr)">
+    <animate attributeName="r" values="3;7;3" dur="2.5s" repeatCount="indefinite" begin="1.2s"/>
+    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.5s" repeatCount="indefinite" begin="1.2s"/>
+  </circle>
+  <circle cx="388" cy="182" r="10" fill="none" stroke="#ff4444" stroke-width="1">
+    <animate attributeName="r" values="8;18;8" dur="2.5s" repeatCount="indefinite" begin="1.2s"/>
+    <animate attributeName="opacity" values="0.4;0;0.4" dur="2.5s" repeatCount="indefinite" begin="1.2s"/>
+  </circle>
+  <!-- Ponto extra mapa -->
+  <circle cx="440" cy="170" r="4" fill="#ff4444" filter="url(#gr)">
+    <animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite" begin="1.6s"/>
+    <animate attributeName="opacity" values="0.8;0.2;0.8" dur="3s" repeatCount="indefinite" begin="1.6s"/>
   </circle>
 
   <!-- Radar (centro: 391, 338) -->
@@ -98,12 +111,12 @@
   <rect x="160" y="498" width="14" height="52" fill="#00cfff" opacity="0.6" rx="1"><animate attributeName="height" values="48;78;58;32;48" dur="4s" repeatCount="indefinite" begin="0.9s"/><animate attributeName="y" values="502;472;492;518;502" dur="4s" repeatCount="indefinite" begin="0.9s"/></rect>
   <rect x="180" y="494" width="14" height="58" fill="#00cfff" opacity="0.6" rx="1"><animate attributeName="height" values="55;28;82;48;55" dur="3.2s" repeatCount="indefinite" begin="1.2s"/><animate attributeName="y" values="495;522;468;502;495" dur="3.2s" repeatCount="indefinite" begin="1.2s"/></rect>
 
-  <!-- Barras direita (base: 874, 538) -->
-  <rect x="858" y="495" width="14" height="48" fill="#00cfff" opacity="0.6" rx="1"><animate attributeName="height" values="42;68;28;78;42" dur="3s" repeatCount="indefinite" begin="0.4s"/><animate attributeName="y" values="501;475;515;465;501" dur="3s" repeatCount="indefinite" begin="0.4s"/></rect>
-  <rect x="878" y="488" width="14" height="55" fill="#1a8fff" opacity="0.6" rx="1"><animate attributeName="height" values="58;32;75;45;58" dur="3.5s" repeatCount="indefinite" begin="0.7s"/><animate attributeName="y" values="485;511;468;498;485" dur="3.5s" repeatCount="indefinite" begin="0.7s"/></rect>
-  <rect x="898" y="502" width="14" height="40" fill="#00cfff" opacity="0.6" rx="1"><animate attributeName="height" values="28;68;48;35;28" dur="2.8s" repeatCount="indefinite" begin="1s"/><animate attributeName="y" values="515;475;495;508;515" dur="2.8s" repeatCount="indefinite" begin="1s"/></rect>
-  <rect x="918" y="478" width="14" height="65" fill="#00cfff" opacity="0.6" rx="1"><animate attributeName="height" values="72;42;58;88;72" dur="4s" repeatCount="indefinite" begin="1.3s"/><animate attributeName="y" values="471;501;485;455;471" dur="4s" repeatCount="indefinite" begin="1.3s"/></rect>
-  <rect x="938" y="488" width="14" height="55" fill="#1a8fff" opacity="0.6" rx="1"><animate attributeName="height" values="48;82;35;62;48" dur="3.2s" repeatCount="indefinite" begin="0.2s"/><animate attributeName="y" values="495;461;508;481;495" dur="3.2s" repeatCount="indefinite" begin="0.2s"/></rect>
+  <!-- Barras direita (base: 872, 518) -->
+  <rect x="858" y="478" width="14" height="40" fill="#00cfff" opacity="0.6" rx="1"><animate attributeName="height" values="42;68;28;78;42" dur="3s" repeatCount="indefinite" begin="0.4s"/><animate attributeName="y" values="476;450;490;440;476" dur="3s" repeatCount="indefinite" begin="0.4s"/></rect>
+  <rect x="878" y="468" width="14" height="50" fill="#1a8fff" opacity="0.6" rx="1"><animate attributeName="height" values="58;32;75;45;58" dur="3.5s" repeatCount="indefinite" begin="0.7s"/><animate attributeName="y" values="460;486;443;473;460" dur="3.5s" repeatCount="indefinite" begin="0.7s"/></rect>
+  <rect x="898" y="482" width="14" height="36" fill="#00cfff" opacity="0.6" rx="1"><animate attributeName="height" values="28;68;48;35;28" dur="2.8s" repeatCount="indefinite" begin="1s"/><animate attributeName="y" values="490;450;470;483;490" dur="2.8s" repeatCount="indefinite" begin="1s"/></rect>
+  <rect x="918" y="458" width="14" height="60" fill="#00cfff" opacity="0.6" rx="1"><animate attributeName="height" values="72;42;58;88;72" dur="4s" repeatCount="indefinite" begin="1.3s"/><animate attributeName="y" values="446;476;460;430;446" dur="4s" repeatCount="indefinite" begin="1.3s"/></rect>
+  <rect x="938" y="468" width="14" height="50" fill="#1a8fff" opacity="0.6" rx="1"><animate attributeName="height" values="48;82;35;62;48" dur="3.2s" repeatCount="indefinite" begin="0.2s"/><animate attributeName="y" values="470;436;483;456;470" dur="3.2s" repeatCount="indefinite" begin="0.2s"/></rect>
 
   <!-- Círculo piso (686, 774) -->
   <ellipse cx="686" cy="774" rx="148" ry="22" fill="none" stroke="#00cfff" stroke-width="1.5" opacity="0.45">
